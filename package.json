@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-http-server",
+  "version": "1.0.0",
+  "description": "A complete Node.js HTTP server using core modules only with file operations and system info routes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "server",
+    "core-modules"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
